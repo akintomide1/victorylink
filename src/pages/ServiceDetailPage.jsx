@@ -1,0 +1,12 @@
+import { Link, useParams } from "react-router-dom";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { allServices } from "../data/site";
+import { usePageMotion } from "../hooks/usePageMotion";
+import { PageBanner } from "../components/common/PageBanner";
+import { Button } from "../components/common/Button";
+import { CTASection } from "../components/sections/CTASection";
+export function ServiceDetailPage() {
+ const {slug}=useParams(); const ref=usePageMotion(); const service=allServices.find(s=>s.slug===slug);
+ if(!service) return <div className="section container"><h1>Service not found</h1><Link to="/services">Back to services</Link></div>;
+ return <div ref={ref}><PageBanner title={service.title} subtitle={service.program}/><section className="section"><div className="container detail-layout"><article className="detail-content" data-reveal><Link to="/services" className="back-link"><ArrowLeft size={16}/> All services</Link><span className="eyebrow">{service.program}</span><h2>{service.title}</h2><p className="lead">{service.description}</p><p>VictoryLink's approach is person-centered. Support is discussed with the individual and their family or chosen support network, with attention to preferences, strengths, daily routines and personal goals.</p><h3>What this support is designed to do</h3><ul className="check-list"><li>Respect each person's dignity, choices and abilities.</li><li>Encourage confidence and participation in everyday life.</li><li>Work in partnership with families and support networks.</li><li>Align support with the individual's assessed needs and applicable plan.</li></ul><p>Specific services, levels and availability are determined by the individual's approved plan and programme requirements. Contact our team to discuss your circumstances.</p><Button to="/contact">Ask about this service <ArrowUpRight size={16}/></Button></article><aside className="detail-aside" data-reveal><span className="eyebrow eyebrow--light">LET'S CONNECT</span><h3>Every person's support journey is different.</h3><p>Speak with our team about your questions and possible next steps.</p><Button to="/contact" variant="light">Contact VictoryLink</Button></aside></div></section><CTASection/></div>
+}
