@@ -10,7 +10,7 @@ export function ServiceCard({ service }) {
       </span>
       <h3>{service.title}</h3>
       <p>{service.description}</p>
-      <Link to={`#`} className="text-link"> {/* /services/${service.slug} */}
+      <Link to={`/services/${service.slug}`} className="text-link"> 
         Explore service <ArrowUpRight size={16} />
       </Link>
     </article>
