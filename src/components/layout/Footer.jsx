@@ -12,7 +12,7 @@ export function Footer() {
             Compassionate, person-centered support that promotes dignity,
             inclusion and greater independence.
           </p>
-          <Link className="footer__learn" to="#"> {/* /about */ }
+          <Link className="footer__learn" to="/about"> 
             Discover VictoryLink <ArrowUpRight size={15} />
           </Link>
         </div>
@@ -20,19 +20,19 @@ export function Footer() {
           <h3>Explore</h3>
           <ul>
             <li>
-              <Link to="#">About us</Link> {/* /about */}
+              <Link to="/about">About us</Link>
             </li>
             <li>
-              <Link to="#">Our services</Link> {/* /services */}
+              <Link to="/services">Our services</Link> 
             </li>
             <li>
-              <Link to="#">Careers</Link> {/* /careers */}
+              <Link to="/careers">Careers</Link> 
             </li>
             <li>
-              <Link to="#">News & insights</Link> {/* /news */}
+              <Link to="/news">News & insights</Link> 
             </li>
             <li>
-              <Link to="#">Contact</Link> {/* /contact */}
+              <Link to="/contact">Contact</Link> 
             </li>
           </ul>
         </div>
@@ -41,7 +41,7 @@ export function Footer() {
           <ul>
             {allServices.slice(0, 5).map((s) => (
               <li key={s.slug}>
-                <Link to={`#`}>{s.title}</Link> {/* /services/${s.slug} */}
+                <Link to={`/services/${s.slug}`}>{s.title}</Link>
               </li>
             ))}
           </ul>
