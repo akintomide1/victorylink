@@ -99,3 +99,22 @@
   opacity: 1;
   transform: translate3d(0, 0, 0);
 }
+
+
+.form-error {
+  color: #dc2626;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.form-success {
+  color: #15803d;
+  font-size: 14px;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+.contact-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

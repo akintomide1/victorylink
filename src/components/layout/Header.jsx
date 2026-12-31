@@ -62,7 +62,7 @@ export function Header() {
 
               <Link
                 className="button button--small"
-                to="#" // /contact
+                to="/contact" 
                 onClick={() => setOpen(false)}
               >
                 Get support

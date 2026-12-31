@@ -15,7 +15,7 @@ export const navigation = [
   { label: "Services", to: "/services" },
   { label: "Careers", to: "/careers" },
   { label: "News", to: "/news" },
-  { label: "Contact Us", to: "/contact" },
+  // { label: "Contact Us", to: "/contact" },
 ];
 
 export const mission = `At VICTORYLINK HOMECARE SERVICES LLC, our mission is to provide compassionate, person-centered, and high-quality homecare services that empower individuals to live with dignity, independence, confidence, and purpose. We are committed to supporting individuals with disabilities, developmental needs, and other daily living challenges through personalized care, respect, and meaningful support.
