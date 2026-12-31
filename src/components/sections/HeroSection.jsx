@@ -214,12 +214,12 @@ export default function HeroSection() {
           </p>
 
           <div className="hero-actions">
-            <Button to="#" variant="light"> {/* /service */}
+            <Button to="/services" variant="light"> 
               Explore our services
               <ArrowRight size={17} />
             </Button>
 
-            <Button to="#" variant="outline-light"> {/* /about */}
+            <Button to="/about" variant="outline-light"> 
               Get to know us
             </Button>
           </div>

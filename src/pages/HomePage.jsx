@@ -138,7 +138,7 @@ export function HomePage() {
               work alongside individuals to encourage confidence, participation
               and personal growth.
             </p>
-            <Button to="#"> {/* /about */}
+            <Button to="/about">
               Our story <ArrowRight size={16} />
             </Button>
           </div>
@@ -167,7 +167,7 @@ export function HomePage() {
             ))}
           </div>
           <div className="center-action">
-            <Button to="#" variant="outline"> {/* /services */}
+            <Button to="/services" variant="outline"> 
               View all services <ArrowRight size={16} />
             </Button>
           </div>
@@ -183,7 +183,7 @@ export function HomePage() {
               We believe great support is built on trust, consistency and a
               shared commitment to each person's goals.
             </p>
-            <Button to="#" variant="outline"> {/* /about */}
+            <Button to="/news" variant="outline"> 
               Why families choose us <ArrowRight size={16} />
             </Button>
           </div>
@@ -214,7 +214,7 @@ export function HomePage() {
             ))}
           </div>
           <div className="center-action">
-            <Button to="#" variant="outline"> {/* /news */}
+            <Button to="/news" variant="outline"> 
               Visit news & insights <ArrowRight size={16} />
             </Button>
           </div>
